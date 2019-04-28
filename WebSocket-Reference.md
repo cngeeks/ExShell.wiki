@@ -5,7 +5,7 @@
 
 - ExShell主站行情请求地址为：wss://api.exshell.com/ws
 - WebSocket API 返回的所有数据都进行了 GZIP 压缩，需要 client 在收到数据之后解压，推荐使用[pako](https://github.com/nodeca/pako)。
-- 请通过 [ExShell symbols接口](http://api.exshell.com/v1/common/symbols) 查询相应的交易对信息
+- 请通过 [ExShell symbols 接口](https://api.exshell.com/v1/common/symbols) 查询相应的交易对信息
 
 ### 2. 心跳
 WebSocket API 支持双向心跳，无论是 Server 还是 Client 都可以发起 `ping` message，对方返回 `pong` message。
