@@ -132,7 +132,7 @@ Key由用户自己保存，用户需提供Access Key。目前关于 apikey
 >
 > -   为了减少已有用户的接入工作量，此处使用了与 REST
 >     接口同样的签名算法进行鉴权，详细请参考
->     [REST\_authentication\#签名运算](https://github.com/ExShell/apidoc/wiki/RESTful-API)。
+>     [API签名运算](https://github.com/ExShell/apidoc/wiki/RESTful-API#api%E7%AD%BE%E5%90%8D%E8%BF%90%E7%AE%97)。
 > -   请注意大小写
 > -   参数 `op`，`cid`, `Signature` **不参加签名计算**
 > -   此处签名计算中请求方法固定值为`GET`，其余值请参考 REST
