@@ -3,9 +3,14 @@
 
 ### 1.基本信息
 
-- ExShell主站行情请求地址为：wss://api.exshell.com/ws/<npnum>
+- ExShell主站行情请求地址为：wss://api.exshell.com/ws/`npnum`
+  
   npnum: 取值范围 1 - 5
+  
   不同的交易对对应不同的npnum。
+
+  例如：wss://api.exshell.com/ws/1
+
 - WebSocket API 返回的所有数据都进行了 GZIP 压缩，需要 client 在收到数据之后解压，推荐使用[pako](https://github.com/nodeca/pako)。
 - 请通过 [ExShell symbols 接口](https://api.exshell.com/v1/pub/symbols) 查询相应的交易对信息，包括交易对所对应的npnum（symbol-in-np）。
 
