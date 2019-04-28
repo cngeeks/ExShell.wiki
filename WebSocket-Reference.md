@@ -3,10 +3,11 @@
 
 ### 1.基本信息
 
-- ExShell主站行情请求地址为：wss://api.exshell.com/ws/<num>
-  num: 取值范围 1 - 5
+- ExShell主站行情请求地址为：wss://api.exshell.com/ws/<npnum>
+  npnum: 取值范围 1 - 5
+  不同的交易对对应不同的npnum。
 - WebSocket API 返回的所有数据都进行了 GZIP 压缩，需要 client 在收到数据之后解压，推荐使用[pako](https://github.com/nodeca/pako)。
-- 请通过 [ExShell symbols 接口](https://api.exshell.com/v1/common/symbols) 查询相应的交易对信息
+- 请通过 [ExShell symbols 接口](https://api.exshell.com/v1/pub/symbols) 查询相应的交易对信息，包括交易对所对应的npnum（symbol-in-np）。
 
 ### 2. 心跳
 WebSocket API 支持双向心跳，无论是 Server 还是 Client 都可以发起 `ping` message，对方返回 `pong` message。
@@ -162,7 +163,7 @@ Key由用户自己保存，用户需提供Access Key。目前关于 apikey
 
 <!-- -->
 
-    /ws/v1\n
+    /ws/1\n
 
 -   按照ASCII码的顺序对参数名进行排序(使用 UTF-8 编码，且进行了 URI
     编码，十六进制字符必须大写，如‘:’会被编码为'%3A'，空格被编码为'%20')。
