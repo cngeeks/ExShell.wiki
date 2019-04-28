@@ -155,7 +155,7 @@ Key由用户自己保存，用户需提供Access Key。目前关于 apikey
 
 <!-- -->
 
-    api.exshellpro.com\n
+    api.exshell.com\n
 
 -   访问方法的路径，后面添加换行符 `\n`。
 
