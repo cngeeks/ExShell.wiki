@@ -3,7 +3,8 @@
 
 ### 1.基本信息
 
-- ExShell主站行情请求地址为：wss://api.exshell.com/ws
+- ExShell主站行情请求地址为：wss://api.exshell.com/ws/<num>
+  num: 取值范围 1 - 5
 - WebSocket API 返回的所有数据都进行了 GZIP 压缩，需要 client 在收到数据之后解压，推荐使用[pako](https://github.com/nodeca/pako)。
 - 请通过 [ExShell symbols 接口](https://api.exshell.com/v1/common/symbols) 查询相应的交易对信息
 
